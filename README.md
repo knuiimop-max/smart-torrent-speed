@@ -1,4 +1,4 @@
-# Adaptive Torrent Limiter
+# Smart torrent speed
 
 A Bash script that automatically adjusts qBittorrent speed limits based on network latency.
 
