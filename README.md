@@ -23,8 +23,8 @@ When someone uses the internet, the script reduces torrent speeds to keep the co
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/adaptive-torrent-limiter.git
-cd adaptive-torrent-limiter
+git clone https://github.com/knuiimop-max/smart-torrent-speed.git
+cd smart-torrent-speed
 chmod +x qb-throttle.sh
 ```
 
